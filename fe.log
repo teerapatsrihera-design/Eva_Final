@@ -1,0 +1,24 @@
+
+> nuxt3-minimal-frontend@1.0.0 dev
+> nuxt dev
+
+[90m[[90mnuxi[90m][39m [90m[32mNuxt [1m3.19.2[22m[90m with Nitro [1m2.12.6[22m[39m
+
+[32m  ➜ Local:   [39m [36m[4mhttp://localhost:[1m3000[22m/[24m[39m
+[90m  ➜ Network:  use [37m--host[90m to expose[39m
+
+
+[43m[30m WARN [39m[49m [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: [36mnpm i baseline-browser-mapping@latest -D[39m
+
+[32m✔[39m Vite client built in 40ms
+
+[43m[30m WARN [39m[49m Browserslist: browsers data (caniuse-lite) is 15 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+/*! 🌼 daisyUI 5.1.29 */
+[32m✔[39m Vite server built in 1578ms
+[90m[[90mnitro[90m][39m [32m✔[39m Nuxt Nitro server built in 2013ms
+[36mℹ[39m Vite client warmed up in 2ms
+[36mℹ[39m [32m✨ new dependencies optimized: [33mvee-validate, yup[32m[39m
+[36mℹ[39m [32m✨ optimized dependencies changed. reloading[39m
